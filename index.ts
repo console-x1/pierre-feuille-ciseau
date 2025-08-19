@@ -20,16 +20,16 @@ function getComputerChoice(): Choice {
 
 function determineWinner(player: Choice, computer: Choice): number {
     turn++
-    if (player === computer) return 0; // égalité
+    if (player === computer) return 0;
 
     if (
         (player === "pierre" && computer === "ciseaux") ||
         (player === "feuille" && computer === "pierre") ||
         (player === "ciseaux" && computer === "feuille")
     ) {
-        return 1; // joueur gagne
+        return 1;
     }
-    return -1; // ordinateur gagne
+    return -1;
 }
 
 function game() {
@@ -55,7 +55,7 @@ function game() {
             rl.close();
             return;
         } else {
-            game(); // relance la manche
+            game();
         }
     });
 }
